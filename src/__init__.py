@@ -1,0 +1,2 @@
+"""Household power forecasting project."""
+

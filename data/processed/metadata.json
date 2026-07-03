@@ -1,0 +1,11 @@
+{
+  "power_source": "UCI Individual household electric power consumption",
+  "power_location": "Sceaux, France",
+  "weather_source": "Meteo-France MENSQ_92_previous-1950-2024.csv.gz",
+  "weather_department": "Hauts-de-Seine (92)",
+  "weather_station": "BAGNEUX (92007001)",
+  "weather_station_distance_km": 3.6863800010207233,
+  "weather_station_month_count": 47,
+  "expected_weather_months": 48,
+  "split_ratio": 0.7
+}
